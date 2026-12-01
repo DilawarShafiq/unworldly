@@ -1,7 +1,7 @@
 # Runtime dependencies
 click>=8.1.0
 watchdog>=3.0.0
-rich>=13.0.0
+rich>=15.0.0
 
 # Dev dependencies
 pytest>=7.0.0
